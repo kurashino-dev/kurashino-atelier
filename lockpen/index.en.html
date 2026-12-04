@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trace, draw, and make it yours | LockPen</title>
+<!-- seo:start -->
+<link rel="canonical" href="https://kurashino-atelier.com/lockpen/index.en.html">
+<link rel="alternate" hreflang="ja" href="https://kurashino-atelier.com/lockpen/">
+<link rel="alternate" hreflang="en" href="https://kurashino-atelier.com/lockpen/index.en.html">
+<link rel="alternate" hreflang="x-default" href="https://kurashino-atelier.com/lockpen/index.en.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kurashino">
+<meta property="og:title" content="Trace, draw, and make it yours | LockPen">
+<meta property="og:description" content="Trace a photo, add color, or draw freely. Fix the image in place and use paper or shrink plastic to bring your ideas off the screen.">
+<meta property="og:url" content="https://kurashino-atelier.com/lockpen/index.en.html">
+<meta property="og:image" content="https://kurashino-atelier.com/assets/kurashino-world.webp">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:end -->
+
+<meta name="description" content="Trace a photo, add color, or draw freely. Fix the image in place and use paper or shrink plastic to bring your ideas off the screen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Noto+Serif+JP:wght@200;300;400&family=Noto+Sans+JP:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --white: #faf9f6;
+      --cream: #ede8de;
+      --green-mid: #8fa882;
+      --green-deep: #4a6741;
+      --ink: #2c2b28;
+      --ink-light: #5c5a55;
+      --ink-muted: #9a9790;
+      --accent: #b8956a;
+    }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      background: var(--white);
+      color: var(--ink);
+      font-family: 'Noto Sans JP', sans-serif;
+      font-weight: 300;
+      line-height: 1.9;
+      -webkit-font-smoothing: antialiased;
+    }
+    .topnav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 28px 60px;
+      border-bottom: 1px solid rgba(196, 168, 130, 0.15);
+    }
+    .nav-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: none;
+    }
+    .nav-logo span { color: var(--green-mid); }
+    .nav-back {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 11px;
+      font-weight: 300;
+      letter-spacing: 0.18em;
+      color: var(--ink-muted);
+      text-decoration: none;
+      text-transform: uppercase;
+      border-bottom: none;
+      transition: color 0.3s ease;
+    }
+    .nav-back:hover { color: var(--green-deep); }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 80px 40px 120px;
+    }
+    .lang-switch {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+      gap: 8px; margin: 0 0 40px; font-size: 13px; letter-spacing: 0.02em;
+    }
+    .lang-switch a { color: var(--green-deep); text-decoration: none; border-bottom: 1px solid rgba(74, 103, 65, 0.35); padding-bottom: 1px; }
+    .lang-switch a:hover { border-bottom-color: var(--green-deep); }
+    .lang-switch .lang-current { color: var(--ink); font-weight: 400; }
+    .lang-switch .sep { color: var(--ink-muted); opacity: 0.5; }
+    .lang-switch .lang-pair { white-space: nowrap; display: inline-flex; gap: 8px; align-items: center; }
+    .page-label {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 12px;
+      letter-spacing: 0.35em;
+      color: var(--green-mid);
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 32px;
+      font-weight: 200;
+      color: var(--ink);
+      margin-bottom: 12px;
+      line-height: 1.5;
+      overflow-wrap: anywhere;
+    }
+    .updated {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-bottom: 20px;
+    }
+    .hero { margin-bottom: 8px; }
+    .lead {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 18px;
+      font-weight: 300;
+      color: var(--green-deep);
+      line-height: 1.9;
+    }
+    .policy-section {
+      margin-bottom: 64px;
+      padding-bottom: 64px;
+      border-bottom: 1px solid var(--cream);
+    }
+    .policy-section:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    h2 {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 18px;
+      font-weight: 300;
+      color: var(--ink);
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--cream);
+      line-height: 1.6;
+      overflow-wrap: anywhere;
+    }
+    h3 {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 13px;
+      font-weight: 400;
+      letter-spacing: 0.05em;
+      color: var(--ink);
+      margin-bottom: 8px;
+      margin-top: 28px;
+    }
+    p {
+      font-size: 14px;
+      color: var(--ink-light);
+      line-height: 2.0;
+      margin-bottom: 16px;
+      overflow-wrap: anywhere;
+    }
+    strong { font-weight: 400; color: var(--ink); }
+    ul, ol {
+      margin: 8px 0 16px 20px;
+      font-size: 14px;
+      color: var(--ink-light);
+      line-height: 2.0;
+    }
+    li { margin-bottom: 4px; overflow-wrap: anywhere; }
+    a {
+      color: var(--green-deep);
+      text-decoration: none;
+      border-bottom: 1px solid var(--green-mid);
+      overflow-wrap: anywhere;
+    }
+    .card {
+      background: #f5f2ec;
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin-bottom: 12px;
+    }
+    .card p { margin-bottom: 8px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 8px; }
+    .badge {
+      display: inline-block;
+      border: 1px dashed var(--accent);
+      color: var(--green-deep);
+      border-radius: 12px;
+      padding: 8px 18px;
+      font-size: 13px;
+      letter-spacing: 0.05em;
+    }
+    table { border-collapse: collapse; width: 100%; font-size: 13px; margin: 8px 0 16px; }
+    th, td { border: 1px solid var(--cream); padding: 8px 12px; text-align: left; vertical-align: top; overflow-wrap: anywhere; word-break: break-word; }
+    th { background: #f5f2ec; font-weight: 400; color: var(--ink); }
+    footer {
+      background: #2c2b28;
+      padding: 40px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .footer-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      color: #faf9f6;
+    }
+    .footer-logo span { color: var(--green-mid); }
+    .footer-copy {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 11px;
+      font-weight: 300;
+      line-height: 1.8;
+      color: rgba(250,249,246,0.5);
+      margin-bottom: 0;
+    }
+    .footer-copy a { color: rgba(250,249,246,0.6); border-bottom: 1px solid rgba(250,249,246,0.3); }
+    .footer-copy a:hover { color: #faf9f6; }
+    @media (max-width: 768px) {
+      .topnav { padding: 20px 24px; }
+      main { padding: 48px 24px 80px; }
+      h1 { font-size: 26px; }
+      .lang-switch { margin-bottom: 32px; }
+      .policy-section { margin-bottom: 48px; padding-bottom: 48px; }
+      .policy-section:last-child { margin-bottom: 0; padding-bottom: 0; }
+      footer { padding: 32px 24px; flex-direction: column; gap: 12px; text-align: center; }
+    }
+      .nw { white-space: nowrap; }
+    .card .small { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--cream); }
+    .card .small p, .card .small li { font-size: 12px; line-height: 1.8; margin-bottom: 4px; }
+    .card .small ul { margin: 4px 0 8px 18px; font-size: 12px; }
+</style>
+<link rel="stylesheet" href="../assets/site-header.css">
+<style>.lang-switch a{min-height:44px;display:inline-flex;align-items:center}.nw{white-space:normal} .updated{color:#716e67}.page-label{color:#607653} .product-brand{display:flex;align-items:center;gap:14px;margin-bottom:24px}.product-brand img{width:58px;height:58px;border-radius:14px}.product-brand span{font:400 30px 'Cormorant Garamond',serif}.showcase h1{font-size:clamp(30px,4vw,44px);color:var(--green-deep);font-weight:300;line-height:1.6}.showcase .lead{margin:24px 0}.wide-visual{width:100%;height:auto;display:block;border-radius:8px}.visual-caption{font-size:12px;margin-top:8px}.story-section{padding:44px 0;border-top:1px solid var(--cream)}.story-section h2{font-size:24px;border:0;margin-bottom:20px}.idea-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.idea-grid .card{margin:0}.palette-detail{display:block;width:min(100%,480px);height:auto;margin:24px auto}.contact-button{display:inline-flex;align-items:center;min-height:44px;padding:8px 20px;border:1px solid var(--green-deep);border-radius:22px;background:var(--green-deep);color:#fff}.table-scroll{overflow-x:auto} @media(max-width:600px){.idea-grid{grid-template-columns:1fr}.story-section{padding:32px 0}th,td{padding:8px} main{padding-top:36px}}</style></head>
+<body><header class="site-header" aria-label="Site header">
+  <a class="nav-logo" href="../index.html"><img class="brand-mark" src="../assets/kurashino-grape-clear-lime-v25-512-transparent.png" width="30" height="38" alt="">Kurashino</a>
+  <a class="nav-back" href="../index.html">← Kurashino</a>
+</header><main><nav class="lang-switch" aria-label="Menu"><span aria-current="page" class="lang-current">Home</span><span class="sep">·</span><a href="privacy.en.html">Privacy</a><span class="sep">·</span><a href="terms.en.html">Terms</a><span class="sep">·</span><a href="support.en.html">Support</a><span class="lang-pair"><span class="sep">|</span><a href="index.html" hreflang="ja" lang="ja">日本語</a></span></nav><section class="showcase"><div class="product-brand"><img src="../assets/lockpen-icon.png" width="512" height="512" alt="LockPen"><span>LockPen</span></div><h1>Turn a favorite photo<br>into something of your own.</h1><p class="lead">Trace a photo, add color, or draw freely. Fix the image in place and use paper or shrink plastic to bring your ideas off the screen.</p><div class="badges"><span class="badge">Coming soon — App Store</span><span class="badge">Coming soon — Google Play</span></div><p>Free to start. Optional one-time Premium purchase; no subscription.</p></section><figure><img class="wide-visual" src="../assets/lockpen-craft-usage.jpg" width="1500" height="644" alt="Tracing a photo onto clear craft material, with colored pens and finished charms"><figcaption class="visual-caption">Illustration of use. Craft materials and pens are not included. This is not an app screenshot.</figcaption></figure><section class="story-section"><p class="section-label">Ideas for everyday life</p><h2>A few ways to make it yours</h2><div class="idea-grid"><div class="card"><h3>A small keepsake</h3><p>Trace a pet photo onto paper or shrink plastic. Add a favorite color and make a charm of your own.</p></div><div class="card"><h3>A little color, just for you</h3><p>Add lines and color over a photo. Hide the reference to see what you have drawn.</p></div><div class="card"><h3>A handmade message</h3><p>Trace flowers or scenery for a card, journal, or gift tag.</p></div><div class="card"><h3>A blank page, a fresh start</h3><p>Draw freely on white paper. Combine circles, triangles, stars, and other shape stamps.</p></div></div></section><section class="story-section"><h2>Room to draw, tools close at hand</h2><p>Move and resize the palette. Choose a pen, eraser, fill tool, line width, or shape. Adjust the reference photo’s visibility, position, and size before tracing.</p><img class="palette-detail" src="../assets/lockpen-palette.png" width="992" height="1090" loading="lazy" alt="LockPen palette: colors, drawing tools, shapes, undo, photo visibility and opacity"><p>A cropped screenshot of the app’s palette.</p></section><section class="story-section"><h2>Free and Premium</h2><div class="table-scroll"><table><thead><tr><th>Feature</th><th>Free</th><th>Premium</th></tr></thead><tbody><tr><td>Colors</td><td>8 colors</td><td>All 114 colors</td></tr><tr><td>Save to Photos</td><td>Included</td><td>Included</td></tr><tr><td>Save editable works in the app</td><td>Not included</td><td>Included</td></tr><tr><td>Banner ads</td><td>Shown</td><td>Hidden</td></tr></tbody></table></div><p>Premium is a one-time purchase. The price shown by your store at purchase applies. Purchases can be restored with the same store account. Purchases do not transfer between Apple and Google.</p></section><section class="story-section"><h2>Before you begin</h2><p>Pinning the screen prevents accidental touches inside LockPen; it does not lock your device or stop app switching. Use a protective sheet and light pressure when tracing on paper or shrink plastic. Keep heat, liquids, blades, and sharp tools away from the screen.</p><p>Photos and artwork are processed on your device and are not sent to Kurashino’s server. See the privacy policy for advertising and store communications.</p><p><a href="support.en.html">How to use LockPen &amp; FAQ</a></p></section></main><footer>
+  <div class="footer-logo">Kurashino<span>.</span></div>
+  <p class="footer-copy">&copy; 2026 Kurashino &middot; LockPen</p>
+</footer></body></html>
