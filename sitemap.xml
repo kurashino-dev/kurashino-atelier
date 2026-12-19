@@ -188,12 +188,60 @@
   <url><loc>https://kurashino-atelier.com/lockpen/privacy.en.html</loc></url>
   <url><loc>https://kurashino-atelier.com/lockpen/support.en.html</loc></url>
   <url><loc>https://kurashino-atelier.com/lockpen/privacy.html</loc></url>
-  <url><loc>https://kurashino-atelier.com/nandeyanen/index.en.html</loc></url>
-  <url><loc>https://kurashino-atelier.com/nandeyanen/</loc></url>
-  <url><loc>https://kurashino-atelier.com/nandeyanen/privacy.en.html</loc></url>
-  <url><loc>https://kurashino-atelier.com/nandeyanen/privacy.html</loc></url>
-  <url><loc>https://kurashino-atelier.com/nandeyanen/support.en.html</loc></url>
-  <url><loc>https://kurashino-atelier.com/nandeyanen/support.html</loc></url>
-  <url><loc>https://kurashino-atelier.com/nandeyanen/terms.en.html</loc></url>
-  <url><loc>https://kurashino-atelier.com/nandeyanen/terms.html</loc></url>
+  <url>
+    <loc>https://kurashino-atelier.com/nandeyanen/index.en.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kurashino-atelier.com/nandeyanen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurashino-atelier.com/nandeyanen/index.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurashino-atelier.com/nandeyanen/index.en.html"/>
+  </url>
+  <url>
+    <loc>https://kurashino-atelier.com/nandeyanen/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kurashino-atelier.com/nandeyanen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurashino-atelier.com/nandeyanen/index.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurashino-atelier.com/nandeyanen/index.en.html"/>
+  </url>
+  <url>
+    <loc>https://kurashino-atelier.com/nandeyanen/privacy.en.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kurashino-atelier.com/nandeyanen/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurashino-atelier.com/nandeyanen/privacy.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurashino-atelier.com/nandeyanen/privacy.en.html"/>
+  </url>
+  <url>
+    <loc>https://kurashino-atelier.com/nandeyanen/privacy.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kurashino-atelier.com/nandeyanen/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurashino-atelier.com/nandeyanen/privacy.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurashino-atelier.com/nandeyanen/privacy.en.html"/>
+  </url>
+  <url>
+    <loc>https://kurashino-atelier.com/nandeyanen/support.en.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kurashino-atelier.com/nandeyanen/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurashino-atelier.com/nandeyanen/support.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurashino-atelier.com/nandeyanen/support.en.html"/>
+  </url>
+  <url>
+    <loc>https://kurashino-atelier.com/nandeyanen/support.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kurashino-atelier.com/nandeyanen/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurashino-atelier.com/nandeyanen/support.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurashino-atelier.com/nandeyanen/support.en.html"/>
+  </url>
+  <url>
+    <loc>https://kurashino-atelier.com/nandeyanen/terms.en.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kurashino-atelier.com/nandeyanen/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurashino-atelier.com/nandeyanen/terms.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurashino-atelier.com/nandeyanen/terms.en.html"/>
+  </url>
+  <url>
+    <loc>https://kurashino-atelier.com/nandeyanen/terms.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kurashino-atelier.com/nandeyanen/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurashino-atelier.com/nandeyanen/terms.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurashino-atelier.com/nandeyanen/terms.en.html"/>
+  </url>
 </urlset>
