@@ -73,6 +73,11 @@
     .lang-switch .lang-current { color: var(--ink); font-weight: 400; }
     .lang-switch .sep { color: var(--ink-muted); opacity: 0.5; }
     .lang-switch .lang-pair { white-space: nowrap; display: inline-flex; gap: 8px; align-items: center; }
+    @media (max-width: 480px) {
+      .lang-switch, .lang-switch .lang-pair { gap: clamp(3px, 1.2vw, 6px); }
+      .lang-switch { font-size: 12px; letter-spacing: 0; margin-left: -12px; margin-right: -12px; }
+      .lang-switch > *, .lang-switch a { white-space: nowrap; }
+    }
     .page-label {
       font-family: 'Cormorant Garamond', serif;
       font-size: 12px;
