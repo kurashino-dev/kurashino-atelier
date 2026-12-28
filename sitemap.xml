@@ -293,6 +293,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kurashino-atelier.com/nandeyanen/support.en.html"/>
   </url>
   <url>
+    <loc>https://kurashino-atelier.com/toycall/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kurashino-atelier.com/toycall/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurashino-atelier.com/toycall/index.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurashino-atelier.com/toycall/index.en.html"/>
+  </url>
+  <url>
+    <loc>https://kurashino-atelier.com/toycall/index.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kurashino-atelier.com/toycall/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurashino-atelier.com/toycall/index.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurashino-atelier.com/toycall/index.en.html"/>
+  </url>
+  <url>
     <loc>https://kurashino-atelier.com/toycall/support.html</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kurashino-atelier.com/toycall/support.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurashino-atelier.com/toycall/support.en.html"/>
