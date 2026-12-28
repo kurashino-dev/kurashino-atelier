@@ -292,4 +292,40 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kurashino-atelier.com/nandeyanen/support.en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kurashino-atelier.com/nandeyanen/support.en.html"/>
   </url>
+  <url>
+    <loc>https://kurashino-atelier.com/toycall/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kurashino-atelier.com/toycall/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurashino-atelier.com/toycall/support.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurashino-atelier.com/toycall/support.en.html"/>
+  </url>
+  <url>
+    <loc>https://kurashino-atelier.com/toycall/support.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kurashino-atelier.com/toycall/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurashino-atelier.com/toycall/support.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurashino-atelier.com/toycall/support.en.html"/>
+  </url>
+  <url>
+    <loc>https://kurashino-atelier.com/toycall/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kurashino-atelier.com/toycall/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurashino-atelier.com/toycall/privacy.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurashino-atelier.com/toycall/privacy.en.html"/>
+  </url>
+  <url>
+    <loc>https://kurashino-atelier.com/toycall/privacy.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kurashino-atelier.com/toycall/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurashino-atelier.com/toycall/privacy.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurashino-atelier.com/toycall/privacy.en.html"/>
+  </url>
+  <url>
+    <loc>https://kurashino-atelier.com/toycall/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kurashino-atelier.com/toycall/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurashino-atelier.com/toycall/terms.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurashino-atelier.com/toycall/terms.en.html"/>
+  </url>
+  <url>
+    <loc>https://kurashino-atelier.com/toycall/terms.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kurashino-atelier.com/toycall/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurashino-atelier.com/toycall/terms.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurashino-atelier.com/toycall/terms.en.html"/>
+  </url>
 </urlset>
