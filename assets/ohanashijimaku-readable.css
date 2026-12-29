@@ -1,0 +1,45 @@
+/* おはなし字幕の8ページだけで読み込む。文字を頼りに読む方に合わせて、本文を濃く大きくする。
+   ほかのアプリのページには使わない（共通の見た目は各ページの style のまま）。 */
+:root { --ink-light:#3f3d39; --ink-muted:#625f59; --green-deep:#3d5835; }
+body { font-weight:400; }
+p, ul, ol, .story-section p { font-size:17px; line-height:1.95; }
+.lead { font-size:20px; font-weight:400; }
+h1, .showcase h1, .story-section h2, .closing h2 { font-weight:400; }
+h2 { font-size:21px; font-weight:400; }
+h3 { font-size:17px; font-weight:400; letter-spacing:.02em; }
+.story-section h3 { font-size:18px; font-weight:400; }
+table { font-size:16px; }
+.updated, .badge, .small-print, .screen-slot, .section-label, .page-label { font-size:14px; }
+.section-label, .page-label { color:var(--green-deep); }
+.showcase .intro-copy { font-size:17px; line-height:2.1; max-width:500px; }
+.story-section .occasion { font-size:15px; }
+.scene blockquote { font-weight:400; }
+.voice-note small { font-size:13px; }
+.reminder-pair small { font-size:15px; }
+.story-section .reminder-pair p { font-size:20px; line-height:1.8; }
+.story-section .plan .plan-number { font-size:30px; line-height:1.4; }
+.compact-faq summary { font-size:17px; }
+.page-links a { font-size:15px; }
+.card .small p, .card .small li, .card .small ul { font-size:15px; }
+.nav-back { font-size:13px; font-weight:400; letter-spacing:.06em; }
+.footer-copy { font-size:13px; font-weight:400; color:rgba(250,249,246,.8); }
+.footer-copy a { color:rgba(250,249,246,.9); }
+.lang-switch { font-size:15px; }
+
+/* 詰まっていた3か所 */
+.features + p { margin-top:32px; }
+.reminder-pair + p { margin-top:28px; }
+.closing h2 { border-bottom:0; padding-bottom:0; margin-bottom:32px; }
+
+@media (max-width:480px) {
+  .lang-switch { font-size:13px; }
+  .showcase h1 { font-size:31px; }
+  .story-section h2, .closing h2 { font-size:25px; }
+  .story-section .reminder-pair p { font-size:18px; }
+  /* 日本語は文ごとの改行をやめ、1〜2文字だけ次の行へ落ちるのを防ぐ */
+  html:lang(ja) .intro-copy br { display:none; }
+  .page-links { gap:8px 12px; }
+  .page-links a { font-size:14px; }
+  .footer-copy a { display:inline-block; }
+}
+@media (max-width:400px) { .lang-switch { font-size:12px; } }

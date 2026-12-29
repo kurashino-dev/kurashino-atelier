@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>サポート | おはなし字幕</title>
+<meta name="description" content="おはなし字幕のサポート。マイクの許可、音声データの追加、使える言語、広告と購入の復元、残した会話の削除。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Noto+Serif+JP:wght@200;300;400&family=Noto+Sans+JP:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --white: #faf9f6;
+      --cream: #ede8de;
+      --green-mid: #8fa882;
+      --green-deep: #4a6741;
+      --ink: #2c2b28;
+      --ink-light: #5c5a55;
+      --ink-muted: #9a9790;
+      --accent: #b8956a;
+    }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      background: var(--white);
+      color: var(--ink);
+      font-family: 'Noto Sans JP', sans-serif;
+      font-weight: 300;
+      line-height: 1.9;
+      -webkit-font-smoothing: antialiased;
+    }
+    .topnav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 28px 60px;
+      border-bottom: 1px solid rgba(196, 168, 130, 0.15);
+    }
+    .nav-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: none;
+    }
+    .nav-logo span { color: var(--green-mid); }
+    .nav-back {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 11px;
+      font-weight: 300;
+      letter-spacing: 0.18em;
+      color: var(--ink-muted);
+      text-decoration: none;
+      text-transform: uppercase;
+      border-bottom: none;
+      transition: color 0.3s ease;
+    }
+    .nav-back:hover { color: var(--green-deep); }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 80px 40px 120px;
+    }
+    .lang-switch {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+      gap: 8px; margin: 0 0 40px; font-size: 13px; letter-spacing: 0.02em;
+    }
+    .lang-switch a { color: var(--green-deep); text-decoration: none; border-bottom: 1px solid rgba(74, 103, 65, 0.35); padding-bottom: 1px; }
+    .lang-switch a:hover { border-bottom-color: var(--green-deep); }
+    .lang-switch .lang-current { color: var(--ink); font-weight: 400; }
+    .lang-switch .sep { color: var(--ink-muted); opacity: 0.5; }
+    .lang-switch .lang-pair { white-space: nowrap; display: inline-flex; gap: 8px; align-items: center; }
+    @media (max-width: 480px) {
+      .lang-switch, .lang-switch .lang-pair { gap: clamp(3px, 1.2vw, 6px); }
+      .lang-switch { font-size: 12px; letter-spacing: 0; margin-left: -12px; margin-right: -12px; }
+      .lang-switch > *, .lang-switch a { white-space: nowrap; }
+    }
+    .page-label {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 12px;
+      letter-spacing: 0.35em;
+      color: var(--green-mid);
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 32px;
+      font-weight: 200;
+      color: var(--ink);
+      margin-bottom: 12px;
+      line-height: 1.5;
+      overflow-wrap: anywhere;
+    }
+    .updated {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-bottom: 20px;
+    }
+    .hero { margin-bottom: 8px; }
+    .lead {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 18px;
+      font-weight: 300;
+      color: var(--green-deep);
+      line-height: 1.9;
+    }
+    .policy-section {
+      margin-bottom: 64px;
+      padding-bottom: 64px;
+      border-bottom: 1px solid var(--cream);
+    }
+    .policy-section:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    h2 {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 18px;
+      font-weight: 300;
+      color: var(--ink);
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--cream);
+      line-height: 1.6;
+      overflow-wrap: anywhere;
+    }
+    h3 {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 13px;
+      font-weight: 400;
+      letter-spacing: 0.05em;
+      color: var(--ink);
+      margin-bottom: 8px;
+      margin-top: 28px;
+    }
+    p {
+      font-size: 14px;
+      color: var(--ink-light);
+      line-height: 2.0;
+      margin-bottom: 16px;
+      overflow-wrap: anywhere;
+    }
+    strong { font-weight: 400; color: var(--ink); }
+    ul, ol {
+      margin: 8px 0 16px 20px;
+      font-size: 14px;
+      color: var(--ink-light);
+      line-height: 2.0;
+    }
+    li { margin-bottom: 4px; overflow-wrap: anywhere; }
+    a {
+      color: var(--green-deep);
+      text-decoration: none;
+      border-bottom: 1px solid var(--green-mid);
+      overflow-wrap: anywhere;
+    }
+    .card {
+      background: #f5f2ec;
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin-bottom: 12px;
+    }
+    .card p { margin-bottom: 8px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 8px; }
+    .badge {
+      display: inline-block;
+      border: 1px dashed var(--accent);
+      color: var(--green-deep);
+      border-radius: 12px;
+      padding: 8px 18px;
+      font-size: 13px;
+      letter-spacing: 0.05em;
+    }
+    table { border-collapse: collapse; width: 100%; font-size: 13px; margin: 8px 0 16px; }
+    th, td { border: 1px solid var(--cream); padding: 8px 12px; text-align: left; vertical-align: top; overflow-wrap: anywhere; word-break: break-word; }
+    th { background: #f5f2ec; font-weight: 400; color: var(--ink); }
+    footer {
+      background: #2c2b28;
+      padding: 40px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .footer-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      color: #faf9f6;
+    }
+    .footer-logo span { color: var(--green-mid); }
+    .footer-copy {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 11px;
+      font-weight: 300;
+      line-height: 1.8;
+      color: rgba(250,249,246,0.5);
+      margin-bottom: 0;
+    }
+    .footer-copy a { color: rgba(250,249,246,0.6); border-bottom: 1px solid rgba(250,249,246,0.3); }
+    .footer-copy a:hover { color: #faf9f6; }
+    @media (max-width: 768px) {
+      .topnav { padding: 20px 24px; }
+      main { padding: 48px 24px 80px; }
+      h1 { font-size: 26px; }
+      .lang-switch { margin-bottom: 32px; }
+      .policy-section { margin-bottom: 48px; padding-bottom: 48px; }
+      .policy-section:last-child { margin-bottom: 0; padding-bottom: 0; }
+      footer { padding: 32px 24px; flex-direction: column; gap: 12px; text-align: center; }
+    }
+      .nw { white-space: nowrap; }
+    .card .small { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--cream); }
+    .card .small p, .card .small li { font-size: 12px; line-height: 1.8; margin-bottom: 4px; }
+    .card .small ul { margin: 4px 0 8px 18px; font-size: 12px; }
+</style>
+<link rel="stylesheet" href="../../assets/site-header.css">
+  <link rel="stylesheet" href="../../assets/ohanashijimaku-readable.css">
+</head>
+<body>
+
+<header class="site-header" aria-label="サイトヘッダー">
+  <a class="nav-logo" href="../../index.html"><img class="brand-mark" src="../../assets/kurashino-grape-clear-lime-v25-512-transparent.png" width="30" height="38" alt="">Kurashino</a>
+  <a class="nav-back" href="../../index.html">← ホームへ戻る</a>
+</header>
+
+<main>
+  <p class="page-label">Support — おはなし字幕</p>
+  <h1>おはなし字幕 <span class="nw">サポート</span></h1>
+  <p class="updated">最終更新日: 2026年12月29日</p>
+  <nav class="lang-switch" aria-label="メニュー">
+    <a href="../../index.html">ホーム</a>
+    <span class="sep">·</span>
+    <a href="../privacy/">プライバシー</a>
+    <span class="sep">·</span>
+    <a href="../terms/">利用規約</a>
+    <span class="sep">·</span>
+    <span class="lang-current" aria-current="page">サポート</span>
+    <span class="lang-pair"><span class="sep">|</span>
+    <a href="../../en/ohanashijimaku/support/" hreflang="en" lang="en">English</a></span>
+  </nav>
+  <div class="policy-section">
+<p>お困りのときは、下の「よくある質問」をご覧ください。</p>
+  </div>
+
+  <div class="policy-section">
+<h2>よくある質問</h2>
+<h3>字幕が出ない・聞き取りが始まらない</h3>
+<p>画面に「マイクのボタンを押してください」と出ているときは、マイクのボタンを押してください。「聞き取りが止まりました」と出たときも同じです。ほかのアプリやホーム画面に移ると聞き取りが止まるので、戻ったらマイクのボタンで再開します。</p>
+
+<h3>マイクを許可するには？</h3>
+<p>はじめてマイクのボタンを押すと、許可を確認する画面が出ます。画面に「マイクを許可してください」と出ているときは、「設定を開く」を押して、端末の設定で本アプリにマイクを許可してください。</p>
+
+<h3>音声データについて</h3>
+<p>iPhone・iPadでは、「最初の1回だけ、音声データをダウンロードします」と出ます。マイクのボタンを押してください。Androidで「音声データが必要です」と出たときは、端末の設定で追加するか、「言語を選ぶ」から別の言語を選んでください。追加する場所は端末によって違います。追加には通信が必要な場合があります。</p>
+
+<h3>どの言語が使えますか？</h3>
+<p>画面の表示は13の言語に対応しています。音声を認識できる言語は、端末とOSの対応状況によります。「この言語は聞き取れません」と出る場合は、「言語を選ぶ」から別の言語を選んでください。どの言語でも聞き取れないときは、この端末では使えません。表示と別の言語を聞き取るときは、「画面とちがう言葉を聞き取る」を使います。</p>
+
+<h3>前の字幕はどうなりますか？</h3>
+<p>前の字幕は同じ画面に残り、下に新しい字幕が続きます。上にさかのぼって読んでいる間は画面が動きません。矢印のボタンで最新の字幕に戻れます。設定した時間が過ぎた字幕は消えます。</p>
+
+<h3>違う人の言葉が同じ行に続く</h3> <p>間があいたときや、声が変わったようなときに行を分けます。間をあけずに話したときや、声が似ているときは、同じ行に続くことがあります。</p>
+
+<h3>字幕の言葉が違う</h3>
+<p>周りの音が少ない場所で、端末を話す人に向けると聞き取りやすくなる場合があります。名前などの決まった言葉は、設定の「名前や言葉を登録」に登録できます。大切な内容は、字幕だけで決めず、話した人に画面を見せて確かめてください。付き添いの方がいれば、一緒に確かめると安心です。</p>
+
+<h3>残した会話を削除するには？</h3>
+<p>「さっきの会話」から「残した会話」を開き、削除したい会話を押して全文を表示し、ごみ箱のボタンを押して、確認します。1件ずつ削除します。削除した会話は元に戻せません。</p>
+
+<h3>広告について</h3>
+<p>「広告を消す」を購入していない場合は、画面の上に広告またはKurashinoのアプリ紹介が出ます。広告の扱いは<a href="../privacy/">プライバシーポリシー</a>をご覧ください。</p>
+
+<h3>購入を復元するには？</h3>
+<p>設定の一番下の「広告を消す」を開き、「購入を復元」を選びます。購入したときと同じストアのアカウントで行ってください。「広告を消す」は買い切りで、定期購入ではありません。返金は、購入されたストア（App Store／Google Play）の手続きをご利用ください。</p>
+  </div>
+
+  <div class="policy-section">
+<h2>不具合・ご意見</h2>
+<div class="card"><p style="margin:0"><a href="https://docs.google.com/forms/d/e/1FAIpQLSdgXGXJNN343EXGq53le6eizoM1UGkirlEx_hrO4BoDT3I9Wg/viewform" target="_blank" rel="noopener noreferrer">不具合・ご意見のフォームを開く</a>（匿名・ログイン不要）<br>運営: Kurashino</p>
+<div class="small"><p>フォームには、お名前、メールアドレス、会話の内容を書かないでください。</p></div>
+</div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-logo">Kurashino<span>.</span></div>
+  <p class="footer-copy">&copy; 2026 Kurashino &middot; おはなし字幕 &middot; <a href="./">サポート・お問い合わせ</a></p>
+</footer>
+
+</body>
+</html>

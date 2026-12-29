@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>プライバシーポリシー | おはなし字幕</title>
+<meta name="description" content="おはなし字幕のプライバシーポリシー。音声の処理、端末に保存する情報と削除方法、広告と購入の取り扱い。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Noto+Serif+JP:wght@200;300;400&family=Noto+Sans+JP:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --white: #faf9f6;
+      --cream: #ede8de;
+      --green-mid: #8fa882;
+      --green-deep: #4a6741;
+      --ink: #2c2b28;
+      --ink-light: #5c5a55;
+      --ink-muted: #9a9790;
+      --accent: #b8956a;
+    }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      background: var(--white);
+      color: var(--ink);
+      font-family: 'Noto Sans JP', sans-serif;
+      font-weight: 300;
+      line-height: 1.9;
+      -webkit-font-smoothing: antialiased;
+    }
+    .topnav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 28px 60px;
+      border-bottom: 1px solid rgba(196, 168, 130, 0.15);
+    }
+    .nav-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: none;
+    }
+    .nav-logo span { color: var(--green-mid); }
+    .nav-back {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 11px;
+      font-weight: 300;
+      letter-spacing: 0.18em;
+      color: var(--ink-muted);
+      text-decoration: none;
+      text-transform: uppercase;
+      border-bottom: none;
+      transition: color 0.3s ease;
+    }
+    .nav-back:hover { color: var(--green-deep); }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 80px 40px 120px;
+    }
+    .lang-switch {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+      gap: 8px; margin: 0 0 40px; font-size: 13px; letter-spacing: 0.02em;
+    }
+    .lang-switch a { color: var(--green-deep); text-decoration: none; border-bottom: 1px solid rgba(74, 103, 65, 0.35); padding-bottom: 1px; }
+    .lang-switch a:hover { border-bottom-color: var(--green-deep); }
+    .lang-switch .lang-current { color: var(--ink); font-weight: 400; }
+    .lang-switch .sep { color: var(--ink-muted); opacity: 0.5; }
+    .lang-switch .lang-pair { white-space: nowrap; display: inline-flex; gap: 8px; align-items: center; }
+    @media (max-width: 480px) {
+      .lang-switch, .lang-switch .lang-pair { gap: clamp(3px, 1.2vw, 6px); }
+      .lang-switch { font-size: 12px; letter-spacing: 0; margin-left: -12px; margin-right: -12px; }
+      .lang-switch > *, .lang-switch a { white-space: nowrap; }
+    }
+    .page-label {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 12px;
+      letter-spacing: 0.35em;
+      color: var(--green-mid);
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 32px;
+      font-weight: 200;
+      color: var(--ink);
+      margin-bottom: 12px;
+      line-height: 1.5;
+      overflow-wrap: anywhere;
+    }
+    .updated {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-bottom: 20px;
+    }
+    .hero { margin-bottom: 8px; }
+    .lead {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 18px;
+      font-weight: 300;
+      color: var(--green-deep);
+      line-height: 1.9;
+    }
+    .policy-section {
+      margin-bottom: 64px;
+      padding-bottom: 64px;
+      border-bottom: 1px solid var(--cream);
+    }
+    .policy-section:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    h2 {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 18px;
+      font-weight: 300;
+      color: var(--ink);
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--cream);
+      line-height: 1.6;
+      overflow-wrap: anywhere;
+    }
+    h3 {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 13px;
+      font-weight: 400;
+      letter-spacing: 0.05em;
+      color: var(--ink);
+      margin-bottom: 8px;
+      margin-top: 28px;
+    }
+    p {
+      font-size: 14px;
+      color: var(--ink-light);
+      line-height: 2.0;
+      margin-bottom: 16px;
+      overflow-wrap: anywhere;
+    }
+    strong { font-weight: 400; color: var(--ink); }
+    ul, ol {
+      margin: 8px 0 16px 20px;
+      font-size: 14px;
+      color: var(--ink-light);
+      line-height: 2.0;
+    }
+    li { margin-bottom: 4px; overflow-wrap: anywhere; }
+    a {
+      color: var(--green-deep);
+      text-decoration: none;
+      border-bottom: 1px solid var(--green-mid);
+      overflow-wrap: anywhere;
+    }
+    .card {
+      background: #f5f2ec;
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin-bottom: 12px;
+    }
+    .card p { margin-bottom: 8px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 8px; }
+    .badge {
+      display: inline-block;
+      border: 1px dashed var(--accent);
+      color: var(--green-deep);
+      border-radius: 12px;
+      padding: 8px 18px;
+      font-size: 13px;
+      letter-spacing: 0.05em;
+    }
+    table { border-collapse: collapse; width: 100%; font-size: 13px; margin: 8px 0 16px; }
+    th, td { border: 1px solid var(--cream); padding: 8px 12px; text-align: left; vertical-align: top; overflow-wrap: anywhere; word-break: break-word; }
+    th { background: #f5f2ec; font-weight: 400; color: var(--ink); }
+    footer {
+      background: #2c2b28;
+      padding: 40px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .footer-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      color: #faf9f6;
+    }
+    .footer-logo span { color: var(--green-mid); }
+    .footer-copy {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 11px;
+      font-weight: 300;
+      line-height: 1.8;
+      color: rgba(250,249,246,0.5);
+      margin-bottom: 0;
+    }
+    .footer-copy a { color: rgba(250,249,246,0.6); border-bottom: 1px solid rgba(250,249,246,0.3); }
+    .footer-copy a:hover { color: #faf9f6; }
+    @media (max-width: 768px) {
+      .topnav { padding: 20px 24px; }
+      main { padding: 48px 24px 80px; }
+      h1 { font-size: 26px; }
+      .lang-switch { margin-bottom: 32px; }
+      .policy-section { margin-bottom: 48px; padding-bottom: 48px; }
+      .policy-section:last-child { margin-bottom: 0; padding-bottom: 0; }
+      footer { padding: 32px 24px; flex-direction: column; gap: 12px; text-align: center; }
+    }
+      .nw { white-space: nowrap; }
+    .card .small { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--cream); }
+    .card .small p, .card .small li { font-size: 12px; line-height: 1.8; margin-bottom: 4px; }
+    .card .small ul { margin: 4px 0 8px 18px; font-size: 12px; }
+</style>
+<link rel="stylesheet" href="../../assets/site-header.css">
+  <link rel="stylesheet" href="../../assets/ohanashijimaku-readable.css">
+</head>
+<body>
+
+<header class="site-header" aria-label="サイトヘッダー">
+  <a class="nav-logo" href="../../index.html"><img class="brand-mark" src="../../assets/kurashino-grape-clear-lime-v25-512-transparent.png" width="30" height="38" alt="">Kurashino</a>
+  <a class="nav-back" href="../../index.html">← ホームへ戻る</a>
+</header>
+
+<main>
+  <p class="page-label">Privacy Policy — おはなし字幕</p>
+  <h1>おはなし字幕 <span class="nw">プライバシーポリシー</span></h1>
+  <p class="updated">施行日・最終更新日: 2026年12月29日</p>
+  <nav class="lang-switch" aria-label="メニュー">
+    <a href="../../index.html">ホーム</a>
+    <span class="sep">·</span>
+    <span class="lang-current" aria-current="page">プライバシー</span>
+    <span class="sep">·</span>
+    <a href="../terms/">利用規約</a>
+    <span class="sep">·</span>
+    <a href="../support/">サポート</a>
+    <span class="lang-pair"><span class="sep">|</span>
+    <a href="../../en/ohanashijimaku/privacy/" hreflang="en" lang="en">English</a></span>
+  </nav>
+  <div class="policy-section">
+<p>Kurashinoは、目の前の相手の話を字幕にするアプリ「おはなし字幕」（以下「本アプリ」）を提供します。本アプリの利用にアカウントは不要で、氏名やメールアドレス、年齢の入力は求めません。</p>
+  </div>
+
+  <div class="policy-section">
+<h2>1. マイクと音声</h2>
+<p>マイクは、話した言葉を字幕にするために使います。音声は、お使いの端末のOSが提供する端末内の音声認識を使って処理します。本アプリは音声の録音ファイルを保存せず、音声や字幕をKurashinoに送りません。</p>
+<p>字幕を行に分けるため、声の変わり目を端末内で一時的に推定します。推定に使う音声や特徴は保存せず、話した人を特定しません。</p>
+<p>OSの音声認識の仕組みそのものについては、AppleまたはGoogleなど、OSや音声認識サービスの提供元の説明に従います。言語を使うための音声データ（音声モデル）は、OSの仕組みで追加します。追加には通信が必要な場合があります。</p>
+<p>マイクの許可は、端末の設定でいつでも変更できます。</p>
+  </div>
+
+  <div class="policy-section">
+<h2>2. 端末に保存する情報</h2>
+<ul>
+<li><strong>通常の字幕の履歴</strong>: 保存せず、メモリ内で一時的に保持します。設定した時間（5分・10分・30分。はじめは10分）が過ぎると消えます。アプリが終了した場合も残りません。</li>
+<li><strong>残した会話</strong>: 「さっきの会話」の「全部残す」か「選んだ会話を残す」で残した字幕の文字と保存日時を、この端末に保存します。</li>
+<li><strong>登録した言葉</strong>: 登録した読み方と表記を、この端末に保存し、音声認識と字幕の補正に使います。</li>
+<li><strong>設定など</strong>: 表示や言語などの設定、最初の設定とマイクの練習が済んだかどうか、評価のお願いを出すための利用回数に関する日付と数、アプリ紹介の表示順、「広告を消す」を購入済みかどうかを、この端末に保存します。</li>
+</ul>
+<p>残した会話と登録した言葉は、端末のバックアップの対象にしない指定をして保存します。設定などの情報は、端末の設定によってはOSのバックアップに含まれることがあります。</p>
+  </div>
+
+  <div class="policy-section">
+<h2>3. 削除の方法</h2>
+<ul>
+<li>通常の字幕の履歴: 「さっきの会話」の「すべて消す」</li>
+<li>残した会話: 「さっきの会話」から「残した会話」を開き、1件ずつ削除</li>
+<li>登録した言葉: 設定の「名前や言葉を登録」で削除</li>
+</ul>
+<p>アプリをアンインストールすると、端末内のアプリのデータは削除されます（OSのバックアップに含まれた情報は、端末やバックアップサービスの設定で管理してください）。Kurashinoは、これらの内容を受け取らないため、代わりに確認や削除をすることはできません。</p>
+  </div>
+
+  <div class="policy-section">
+<h2>4. 広告</h2>
+<p>「広告を消す」を購入していない場合、画面の上にバナー広告を表示します（画面の高さが低いときの字幕などの画面では表示しません）。広告はGoogle AdMobが配信します。広告の配信、計測、不正防止のため、GoogleがIPアドレス（おおよその位置の推定に使われることがあります）、広告IDなどの端末の識別子、広告の表示や操作の情報、診断情報などを扱う場合があります。</p>
+<p>個人に合わせた広告は要求せず、広告の内容は全年齢向けに限ります。音声、字幕、残した会話、登録した言葉を広告に渡しません。</p>
+<p>広告に同意が必要な地域では、広告の前に同意を確認します。そのような地域では、「アプリについて」の「広告のプライバシー設定」から選び直せます。</p>
+<p>広告を表示できないときは、代わりにKurashinoのほかのアプリの紹介を表示します。紹介を押すと、そのアプリのストアのページが開きます。</p>
+<p><a href="https://policies.google.com/privacy?hl=ja">Googleのプライバシーポリシー</a></p>
+  </div>
+
+  <div class="policy-section">
+<h2>5. 購入</h2>
+<p>買い切りの「広告を消す」の支払いは、AppleまたはGoogleが処理します。本アプリは、購入の手続きと復元のためにストアから購入の状態を確認し、購入済みかどうかだけを端末に保存します。カード番号などの支払い情報は取得しません。</p>
+  </div>
+
+  <div class="policy-section">
+<h2>6. 不具合・ご意見</h2>
+<p>不具合やご意見は、<a href="https://docs.google.com/forms/d/e/1FAIpQLSdgXGXJNN343EXGq53le6eizoM1UGkirlEx_hrO4BoDT3I9Wg/viewform" target="_blank" rel="noopener noreferrer">Googleフォーム</a>から匿名で送れます。アプリは、端末の種類、OSとアプリの版を画面に表示し、フォームを開くときにコピーします。自動では送信しません。フォームには、お名前、メールアドレス、会話の内容を書かないでください。送られた回答はGoogleのサービスに保存され、Kurashinoは不具合の調査と改善のために使い、必要な期間だけ保管します。連絡先をお聞きしないため、特定の方の回答を探して削除できない場合があります。</p>
+  </div>
+
+  <div class="policy-section">
+<h2>7. 国外での処理</h2>
+<p>広告、購入、不具合・ご意見のフォームに関する情報は、Google、Appleなどの事業者が運用する、お住まいの国の外の施設で処理される場合があります。</p>
+  </div>
+
+  <div class="policy-section">
+<h2>8. お子さまの情報</h2>
+<p>本アプリは年齢をお尋ねしません。Kurashinoは、お子さまを含め、利用する方の氏名、連絡先、声を受け取りません。広告での情報の扱いは、4に書いたとおりです。</p>
+  </div>
+
+  <div class="policy-section">
+<h2>9. 使っていないもの</h2>
+<ul>
+<li>Kurashino独自のアクセス解析や利用状況の収集</li>
+<li>端末の位置情報（GPSなど）、連絡先、写真、カメラの利用</li>
+<li>ほかのアプリやサイトをまたいで追跡することの許可の確認</li>
+</ul>
+  </div>
+
+  <div class="policy-section">
+<h2>10. このポリシーの変更</h2>
+<p>アプリの機能や法令の変更に合わせて、このポリシーを見直すことがあります。変更したときは、このページの内容と最終更新日を更新します。重要な変更は、アプリまたはストアの説明でもお知らせします。</p>
+  </div>
+
+  <div class="policy-section">
+<h2>11. お問い合わせ</h2>
+<p>運営者: Kurashino。不具合やご意見については<a href="../support/">サポート</a>をご覧ください。データの取り扱いについて返信が必要な場合は、App StoreまたはGoogle Playの本アプリのページにある開発者の連絡先をご利用ください。</p>
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-logo">Kurashino<span>.</span></div>
+  <p class="footer-copy">&copy; 2026 Kurashino &middot; おはなし字幕 &middot; <a href="../support/">サポート・お問い合わせ</a></p>
+</footer>
+
+</body>
+</html>
