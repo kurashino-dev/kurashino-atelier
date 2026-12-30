@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>おはなし字幕 | 目の前の会話を、大きな文字に</title>
+<!-- seo:start -->
+<link rel="canonical" href="https://kurashino-atelier.com/ohanashijimaku/">
+<link rel="alternate" hreflang="ja" href="https://kurashino-atelier.com/ohanashijimaku/">
+<link rel="alternate" hreflang="en" href="https://kurashino-atelier.com/en/ohanashijimaku/">
+<link rel="alternate" hreflang="x-default" href="https://kurashino-atelier.com/en/ohanashijimaku/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kurashino">
+<meta property="og:title" content="おはなし字幕 | 目の前の会話を、大きな文字に">
+<meta property="og:description" content="目の前の会話を、端末の中で大きな文字にするアプリ。聞き逃した言葉を文字で確かめ、必要な会話は残して読み返せます。画面を上下反転して、向かいの人にも見せられます。無料（広告あり）。近日公開予定。">
+<meta property="og:url" content="https://kurashino-atelier.com/ohanashijimaku/">
+<meta property="og:image" content="https://kurashino-atelier.com/assets/ohanashijimaku-feature-ja.jpg">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:end -->
+<meta name="description" content="目の前の会話を、端末の中で大きな文字にするアプリ。聞き逃した言葉を文字で確かめ、必要な会話は残して読み返せます。画面を上下反転して、向かいの人にも見せられます。無料（広告あり）。近日公開予定。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Noto+Serif+JP:wght@200;300;400&family=Noto+Sans+JP:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --white: #faf9f6;
+      --cream: #ede8de;
+      --green-mid: #8fa882;
+      --green-deep: #4a6741;
+      --ink: #2c2b28;
+      --ink-light: #5c5a55;
+      --ink-muted: #9a9790;
+      --accent: #b8956a;
+    }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      background: var(--white);
+      color: var(--ink);
+      font-family: 'Noto Sans JP', sans-serif;
+      font-weight: 300;
+      line-height: 1.9;
+      -webkit-font-smoothing: antialiased;
+    }
+    .topnav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 28px 60px;
+      border-bottom: 1px solid rgba(196, 168, 130, 0.15);
+    }
+    .nav-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: none;
+    }
+    .nav-logo span { color: var(--green-mid); }
+    .nav-back {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 11px;
+      font-weight: 300;
+      letter-spacing: 0.18em;
+      color: var(--ink-muted);
+      text-decoration: none;
+      text-transform: uppercase;
+      border-bottom: none;
+      transition: color 0.3s ease;
+    }
+    .nav-back:hover { color: var(--green-deep); }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 80px 40px 120px;
+    }
+    .lang-switch {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+      gap: 8px; margin: 0 0 40px; font-size: 13px; letter-spacing: 0.02em;
+    }
+    .lang-switch a { color: var(--green-deep); text-decoration: none; border-bottom: 1px solid rgba(74, 103, 65, 0.35); padding-bottom: 1px; }
+    .lang-switch a:hover { border-bottom-color: var(--green-deep); }
+    .lang-switch .lang-current { color: var(--ink); font-weight: 400; }
+    .lang-switch .sep { color: var(--ink-muted); opacity: 0.5; }
+    .lang-switch .lang-pair { white-space: nowrap; display: inline-flex; gap: 8px; align-items: center; }
+    @media (max-width: 480px) {
+      .lang-switch, .lang-switch .lang-pair { gap: clamp(3px, 1.2vw, 6px); }
+      .lang-switch { font-size: 12px; letter-spacing: 0; margin-left: -12px; margin-right: -12px; }
+      .lang-switch > *, .lang-switch a { white-space: nowrap; }
+    }
+    .page-label {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 12px;
+      letter-spacing: 0.35em;
+      color: var(--green-mid);
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 32px;
+      font-weight: 200;
+      color: var(--ink);
+      margin-bottom: 12px;
+      line-height: 1.5;
+      overflow-wrap: anywhere;
+    }
+    .updated {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-bottom: 20px;
+    }
+    .hero { margin-bottom: 8px; }
+    .lead {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 18px;
+      font-weight: 300;
+      color: var(--green-deep);
+      line-height: 1.9;
+    }
+    .policy-section {
+      margin-bottom: 64px;
+      padding-bottom: 64px;
+      border-bottom: 1px solid var(--cream);
+    }
+    .policy-section:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    h2 {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 18px;
+      font-weight: 300;
+      color: var(--ink);
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--cream);
+      line-height: 1.6;
+      overflow-wrap: anywhere;
+    }
+    h3 {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 13px;
+      font-weight: 400;
+      letter-spacing: 0.05em;
+      color: var(--ink);
+      margin-bottom: 8px;
+      margin-top: 28px;
+    }
+    p {
+      font-size: 14px;
+      color: var(--ink-light);
+      line-height: 2.0;
+      margin-bottom: 16px;
+      overflow-wrap: anywhere;
+    }
+    strong { font-weight: 400; color: var(--ink); }
+    ul, ol {
+      margin: 8px 0 16px 20px;
+      font-size: 14px;
+      color: var(--ink-light);
+      line-height: 2.0;
+    }
+    li { margin-bottom: 4px; overflow-wrap: anywhere; }
+    a {
+      color: var(--green-deep);
+      text-decoration: none;
+      border-bottom: 1px solid var(--green-mid);
+      overflow-wrap: anywhere;
+    }
+    .card {
+      background: #f5f2ec;
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin-bottom: 12px;
+    }
+    .card p { margin-bottom: 8px; }
+    .badges { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 24px 0 8px; }
+    .store { border-bottom: none; display: inline-block; }
+    .store img { display: block; height: 48px; width: auto; }
+    .badges + .policy-section { margin-top: 48px; }
+    .badge {
+      display: inline-block;
+      border: 1px dashed var(--accent);
+      color: var(--green-deep);
+      border-radius: 12px;
+      padding: 8px 18px;
+      font-size: 13px;
+      letter-spacing: 0.05em;
+    }
+    table { border-collapse: collapse; width: 100%; font-size: 13px; margin: 8px 0 16px; }
+    th, td { border: 1px solid var(--cream); padding: 8px 12px; text-align: left; vertical-align: top; overflow-wrap: anywhere; word-break: break-word; }
+    th { background: #f5f2ec; font-weight: 400; color: var(--ink); }
+    footer {
+      background: #2c2b28;
+      padding: 40px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .footer-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      color: #faf9f6;
+    }
+    .footer-logo span { color: var(--green-mid); }
+    .footer-copy {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 11px;
+      font-weight: 300;
+      line-height: 1.8;
+      color: rgba(250,249,246,0.5);
+      margin-bottom: 0;
+    }
+    .footer-copy a { color: rgba(250,249,246,0.6); border-bottom: 1px solid rgba(250,249,246,0.3); }
+    .footer-copy a:hover { color: #faf9f6; }
+    @media (max-width: 768px) {
+      .topnav { padding: 20px 24px; }
+      main { padding: 48px 24px 80px; }
+      h1 { font-size: 26px; }
+      .lang-switch { margin-bottom: 32px; }
+      .policy-section { margin-bottom: 48px; padding-bottom: 48px; }
+      .policy-section:last-child { margin-bottom: 0; padding-bottom: 0; }
+      footer { padding: 32px 24px; flex-direction: column; gap: 12px; text-align: center; }
+    }
+      .nw { white-space: nowrap; }
+    .card .small { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--cream); }
+    .card .small p, .card .small li { font-size: 12px; line-height: 1.8; margin-bottom: 4px; }
+    .card .small ul { margin: 4px 0 8px 18px; font-size: 12px; }
+
+
+    /* Shared Kurashino typography and palette; product stories before instructions. */
+    main { max-width:1120px; padding:40px 40px 80px; }
+    .lang-switch { margin-bottom:44px; }
+    .lang-switch a { min-height:44px; display:inline-flex; align-items:center; }
+    .showcase { display:grid; grid-template-columns:1.15fr 1fr; gap:56px; align-items:center; padding:18px 0 64px; }
+    .product-brand { display:flex; align-items:center; gap:12px; margin-bottom:26px; }
+    .product-brand img { width:42px; height:42px; border-radius:10px; }
+    .product-brand span { font:400 27px 'Cormorant Garamond',serif; letter-spacing:.04em; }
+    .showcase h1 { font-size:clamp(30px,3.5vw,45px); line-height:1.65; color:var(--green-deep); letter-spacing:.025em; margin:0 0 24px; font-weight:300; }
+    .showcase .intro-copy { font-size:15px; line-height:2.2; max-width:470px; }
+    .showcase .badges { justify-content:flex-start; margin:28px 0 12px; }
+    .small-print { font-size:12px; color:var(--ink-light); line-height:1.9; }
+    .voice-stage { background:#eeeae1; position:relative; min-height:480px; border-radius:140px 140px 8px 8px; display:flex; align-items:center; justify-content:center; padding:44px 20px; }
+    .phone-screen { width:186px; height:auto; display:block; border:5px solid #faf9f6; border-radius:28px; box-shadow:0 16px 35px #2c2b2815; }
+    .voice-note { position:absolute; background:#faf9f6; border:1px solid #ded8cd; padding:14px 20px; border-radius:20px 20px 20px 3px; font-family:'Noto Serif JP',serif; font-size:18px; line-height:1.7; color:var(--green-deep); margin:0; }
+    .voice-note.morning { top:32px; left:12px; }
+    .voice-note.evening { bottom:38px; right:8px; border-radius:20px 20px 3px 20px; }
+    .voice-note small { display:block; font:11px/1.8 'Noto Sans JP',sans-serif; letter-spacing:.03em; color:var(--ink-light); }
+    .section-label { font:400 12px 'Cormorant Garamond',serif; letter-spacing:.22em; text-transform:uppercase; color:var(--green-deep); margin-bottom:14px; }
+    .story-section { padding:56px 0; border-top:1px solid var(--cream); scroll-margin-top:24px; }
+    .story-section h2 { font:300 28px/1.7 'Noto Serif JP',serif; border:0; padding:0; margin:0 0 18px; color:var(--ink); }
+    .story-section h3 { font-size:16px; line-height:1.8; font-weight:400; margin:0 0 10px; }
+    .story-section p { font-size:14px; line-height:2.1; }
+    .section-intro { max-width:650px; margin-bottom:30px; }
+    .scene-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 40px; }
+    .scene { padding:26px 0; border-top:1px solid var(--cream); }
+    .scene .occasion { font-size:12px; letter-spacing:.04em; color:var(--ink-light); margin-bottom:12px; }
+    .scene blockquote { font:300 25px/1.8 'Noto Serif JP',serif; color:var(--green-deep); margin:0 0 14px; }
+    .scene p:last-child { margin:0; }
+    .voice-choice { margin:22px 0 0; background:#f0eee6; padding:24px 28px; border-left:3px solid #8fa882; }
+    .voice-choice p { margin:0; }
+    .visual-story { display:grid; grid-template-columns:.8fr 1.2fr; gap:64px; align-items:center; }
+    .water-sample { display:flex; justify-content:center; background:#edf1ee; border-radius:90px 90px 4px 4px; padding:32px; }
+    .water-sample img { width:155px; height:auto; border-radius:22px; }
+    .reminder-pair { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin:26px 0 0; }
+    .reminder-pair div { border-top:1px solid #c6cfbf; padding-top:16px; }
+    .reminder-pair small { display:block; font-size:12px; color:var(--ink-light); margin-bottom:8px; }
+    .reminder-pair p { font-family:'Noto Serif JP',serif; color:var(--green-deep); font-size:19px; margin:0; }
+    .features { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:32px; margin-top:36px; }
+    .features article { border-top:1px solid var(--cream); padding-top:20px; }
+    .features p { margin:0; }
+    .plans { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; margin-top:28px; }
+    .plan { padding:26px 22px; background:#f0eee6; }
+    .plan .plan-number { font:400 32px/1.4 'Noto Sans JP',sans-serif; font-variant-numeric:tabular-nums; color:var(--green-deep); margin:8px 0 14px; }
+    .plan p { margin-bottom:0; }
+    .plan.highlight { background:#e5ebdf; }
+    .compact-faq details { border-bottom:1px solid var(--cream); padding:16px 0; }
+    .compact-faq summary { cursor:pointer; padding:10px 0; min-height:44px; font-size:14px; color:var(--ink); }
+    .compact-faq details p { margin:12px 0; max-width:760px; }
+    .closing { text-align:center; padding:54px 0 24px; }
+    .closing h2 { font:300 28px/1.8 'Noto Serif JP',serif; }
+    .closing .badges { margin:24px 0; }
+    .page-links { display:flex; justify-content:center; flex-wrap:wrap; gap:12px 24px; }
+    .page-links a { display:inline-flex; align-items:center; min-height:44px; color:var(--green-deep); font-size:12px; }
+    a:focus-visible,summary:focus-visible { outline:2px solid var(--green-deep); outline-offset:5px; }
+    @media(max-width:760px) {
+      main { padding:28px 24px 60px; }
+      .showcase { grid-template-columns:1fr; gap:30px; padding-top:0; }
+      .showcase h1 { font-size:32px; }
+      .voice-stage { min-height:430px; width:100%; max-width:420px; justify-self:center; }
+      .voice-stage .phone-screen { width:158px; }
+      .visual-story { grid-template-columns:1fr; gap:32px; }
+      .water-sample { display:none; }
+      .story-section { padding:38px 0; }
+      .story-section h2,.closing h2 { font-size:25px; }
+      .features { grid-template-columns:1fr; gap:22px; }
+      .plans { grid-template-columns:1fr; gap:12px; }
+      .plan { padding:22px; }
+      .plan .plan-number { font-size:32px; }
+    }
+    @media(max-width:480px) {
+      .scene-grid { grid-template-columns:1fr; }
+      .scene blockquote { font-size:23px; }
+      .lang-switch { margin-bottom:24px; }
+      .voice-note { font-size:17px; padding:12px 16px; }
+      .showcase .badges { justify-content:center; }
+      .voice-choice { padding:20px; }
+    }
+    .voice-stage .phone-screen { width:230px; }
+    .shots { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:32px; margin:36px 0 0; padding:0; list-style:none; }
+    .shots li { margin:0; text-align:center; }
+    .shots img { width:100%; max-width:250px; height:auto; display:block; margin:0 auto 16px; border-radius:24px; box-shadow:0 12px 28px #2c2b2815; }
+    @media(max-width:760px) {
+      .voice-stage .phone-screen { width:210px; }
+      .shots { grid-template-columns:1fr; gap:36px; }
+      .shots img { max-width:230px; }
+    }
+</style>
+<link rel="stylesheet" href="../assets/site-header.css">
+  <style>
+    /* おはなし字幕: 画面の画像が固まるまでの置き場所と、料金が2区分のときの並び */
+    .screen-slot { width:186px; aspect-ratio:442/960; display:flex; align-items:center; justify-content:center; text-align:center; border:2px dashed #8fa882; border-radius:28px; background:#faf9f6; color:var(--ink-light); font-size:12px; line-height:1.9; padding:16px; }
+    .plans.two { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .plans + p { margin-top:18px; }
+    .closing .badges { justify-content:center; }
+    @media(max-width:760px) { .screen-slot { width:158px; } .plans.two { grid-template-columns:1fr; } }
+    @media(max-width:400px) { .lang-switch, .lang-switch .lang-pair { gap:3px; } .lang-switch { font-size:11px; margin-left:-16px; margin-right:-16px; } }
+  </style>
+  <link rel="stylesheet" href="../assets/ohanashijimaku-readable.css">
+</head>
+<body>
+
+<header class="site-header" aria-label="サイトヘッダー">
+  <a class="nav-logo" href="../index.html"><img class="brand-mark" src="../assets/kurashino-grape-clear-lime-v25-512-transparent.png" width="30" height="38" alt="">Kurashino</a>
+  <a class="nav-back" href="../index.html">← ホームへ戻る</a>
+</header>
+
+<main>
+<nav class="lang-switch" aria-label="メニュー">
+    <span class="lang-current" aria-current="page">ホーム</span>
+    <span class="sep">·</span>
+    <a href="#moments">使い方</a>
+    <span class="sep">·</span>
+    <a href="privacy/">プライバシー</a>
+    <span class="sep">·</span>
+    <a href="terms/">利用規約</a>
+    <span class="sep">·</span>
+    <a href="support/">サポート</a>
+    <span class="lang-pair"><span class="sep">|</span>
+    <a href="../en/ohanashijimaku/" hreflang="en" lang="en">English</a></span>
+  </nav>
+<section class="showcase" aria-label="おはなし字幕の紹介">
+  <div><div class="product-brand"><img src="../assets/ohanashijimaku-icon.png" width="42" height="42" alt=""><span>おはなし字幕</span></div>
+  <h1>目の前の会話を、<br>大きな文字に。</h1>
+  <p class="intro-copy">声を文字にして、何度も聞き直さずに<br>会話を楽しむお手伝いをします。<br>話した言葉は、すぐに大きな字幕になります。<br>聞き逃したところは、あとから読み返せます。</p>
+  <div class="badges"><span class="badge">App Store · 近日公開予定</span><span class="badge">Google Play · 近日公開予定</span></div><p class="small-print">無料で使えます。広告が表示されます。アカウント登録は不要です。</p></div>
+  <div class="voice-stage"><img class="phone-screen" src="../assets/ohanashijimaku-captions-ja.webp" width="660" height="1434" alt="アプリの紹介画像。「来週の日曜は、温泉に行こう。」「いいね。」などの会話が、大きな字幕で並んでいる"></div>
+</section>
+<section class="story-section" id="moments"><p class="section-label">For face-to-face talks</p><h2><span style="display:inline-block">開いたら、</span><span style="display:inline-block">すぐ読める。</span></h2><p class="section-intro">アプリを開くと聞き取りが始まります（はじめてのときはマイクの許可が必要です）。マイクのボタンで、一時停止と再開ができます。ホーム画面に「字幕をはじめる」ボタンを置けば、すぐに始められます。</p>
+<div class="scene-grid"><article class="scene"><p class="occasion">薬局や窓口の説明で</p><blockquote>「朝と夜の、2回です」</blockquote><p>「もう一度読む」を開いて「全部残す」を押すか、残したい言葉を押して選び「選んだ会話を残す」を押します。聞き取りは止まりません。残したものは「残した会話」で読み返せて、1件ずつでも、まとめてでも消せます。</p></article>
+<article class="scene"><p class="occasion">向かいの人に見せる</p><blockquote>「こう表示されています」</blockquote><p>上下反転のボタンで、字幕と履歴の文字だけが向かい側を向きます。ボタンの位置は手元のままです。</p></article>
+<article class="scene"><p class="occasion">何人かで話すとき</p><blockquote>「それ、いいですね」</blockquote><p>間があいたときや、声が変わったようなときに、新しい行に分けます。行の分け方は目安で、誰が話したかを特定するものではありません。</p></article>
+<article class="scene"><p class="occasion">よく出る名前や言葉に</p><blockquote>「齋藤さんです」</blockquote><p>読み方と表示したい文字を「名前や言葉を登録」に登録すると、字幕の表記を置き換えます。</p></article></div>
+<div class="voice-choice"><h3>大切なことは、字幕だけで決めないでください。</h3><p>字幕は、まちがうことや抜けることがあります。薬の名前や量、時間、体調や安全に関わることは、話した人に画面を見せて、合っているか確かめてもらってください。付き添いの方がいれば、一緒に確かめると安心です。薬は、お薬の説明書や薬袋でも確かめてください。</p></div></section>
+<section class="story-section" id="screens"><h2>使うときの画面</h2><ul class="shots"><li><img src="../assets/ohanashijimaku-flip-ja.webp" width="660" height="1434" alt="字幕だけが上下反転し、ボタンは手元に残っている画面" loading="lazy"><p>向かいの人に、字幕を見せられます。</p></li><li><img src="../assets/ohanashijimaku-colors-ja.webp" width="660" height="1434" alt="5つの配色で、同じ字幕を並べた見本" loading="lazy"><p>色は5つ、文字の大きさは4つ。</p></li><li><img src="../assets/ohanashijimaku-keep-ja.webp" width="660" height="1434" alt="会話の中から、残したい言葉を2つ選んだ画面" loading="lazy"><p>覚えておきたいことを、選んで残せます。</p></li></ul></section>
+<section class="story-section" id="reading"><p class="section-label">Easy to read</p><h2><span style="display:inline-block">自分が読みやすい</span><span style="display:inline-block">見え方で。</span></h2><div class="features"><article><h3>文字の大きさ</h3><p>小・中・大・特大の4段階。設定の見本で、実際の大きさを確かめて選べます。</p></article><article><h3>5つの配色</h3><p>オレンジに黒文字、抹茶に黒文字、白に黒文字、黒に白文字、黒に黄色文字から選べます。</p></article><article><h3>会話を行に分けて表示（目安）</h3><p>間があいたときや、声が変わったようなときは、次の行から始めます。続けて話すと、同じ行に入ることがあります。</p></article></div><p class="small-print">画面の表示は13の言語（日本語、英語、簡体字中国語、繁体字中国語、韓国語、スペイン語、ポルトガル語、フランス語、インドネシア語、ベトナム語、ロシア語、ドイツ語、イタリア語）に対応します。音声を認識できる言語は、端末の対応状況によります。</p></section>
+<section class="story-section"><p class="section-label">On your device</p><h2><span style="display:inline-block">声は、</span><span style="display:inline-block">端末の中で</span><span style="display:inline-block">文字に。</span></h2><p>音声は端末内で処理し、録音ファイルは残しません。話した内容が、この端末の外に送られることはありません。通常の字幕の履歴は一時的なもので、設定の「会話が消えるまで」で選んだ時間（5分・10分・30分。はじめは10分）が過ぎると消えます。アプリを閉じても、その時間までは残ります。</p><div class="reminder-pair"><div><small>残した会話</small><p>この端末に保存</p></div><div><small>登録した言葉</small><p>この端末だけに</p></div></div><p class="small-print">どちらも、あとから削除できます。広告の表示と購入の手続きには通信を使います。広告のために、Googleが端末や通信の情報を扱います。詳しくは<a href="privacy/">プライバシーポリシー</a>をご覧ください。</p></section>
+<section class="story-section" id="free-and-paid"><p class="section-label">Free to use</p><h2><span style="display:inline-block">機能は、</span><span style="display:inline-block">すべて無料です。</span></h2><div class="plans two"><article class="plan"><h3>無料で使う</h3><p class="plan-number">すべての機能</p><p>画面の上に、広告またはKurashinoのアプリ紹介が表示されます。</p></article><article class="plan highlight"><h3>「広告を消す」</h3><p class="plan-number">買い切り</p><p>1回の購入で、広告とアプリ紹介が表示されなくなります。定期購入ではありません。</p></article></div><p class="small-print">価格は各ストアの購入画面に表示されます。機種変更や再インストールのあとは「購入を復元」を使えます。</p><p class="small-print">対応: iOS 26以上、Android 12以上。端末内の音声認識に対応していない端末や言語では、使えない場合があります。</p></section>
+<section class="story-section compact-faq" id="faq"><h2>気になることは、こちらに。</h2><details><summary>字幕は正確ですか？</summary><p>周りの音、話し方、端末などによって、誤ることや抜けることがあります。大切な内容は、話した人に画面を見せて確かめてください。</p></details><details><summary>話した声は保存されますか？</summary><p>録音ファイルは作りません。この端末に保存するのは、字幕の文字と日時だけです。通常の字幕は、設定で選んだ時間が過ぎると消えます。「全部残す」か「選んだ会話を残す」で残したものは、自分で消すまで残ります。</p></details><details><summary>使う前に準備は必要ですか？</summary><p>マイクの許可が必要です。言語によっては、音声データの追加が必要です。詳しくは<a href="support/">サポート</a>をご覧ください。</p></details><details><summary>いつから使えますか？</summary><p>App StoreとGoogle Playのどちらでも、近日公開予定です。</p></details></section>
+<section class="closing"><h2>目の前の会話に、<br>文字の手がかりを。</h2><div class="badges"><span class="badge">App Store · 近日公開予定</span><span class="badge">Google Play · 近日公開予定</span></div><nav class="page-links" aria-label="ご案内"><a href="support/">サポート・お問い合わせ</a><a href="privacy/">プライバシー</a><a href="terms/">利用規約</a></nav></section>
+</main>
+
+<footer>
+  <div class="footer-logo">Kurashino<span>.</span></div>
+  <p class="footer-copy">&copy; 2026 Kurashino &middot; おはなし字幕 &middot; <a href="support/">サポート・お問い合わせ</a></p>
+</footer>
+
+</body>
+</html>
