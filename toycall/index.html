@@ -257,6 +257,16 @@
     .story-section h3 { font-size:16px; line-height:1.8; font-weight:400; margin:0 0 10px; }
     .story-section p { font-size:14px; line-height:2.1; }
     .section-intro { max-width:650px; margin-bottom:30px; }
+    .shots { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:28px; margin:34px 0 12px; }
+    .shots figure { margin:0; text-align:center; }
+    .shots img { display:block; width:100%; height:auto; border:1px solid var(--cream); border-radius:26px; }
+    .shots figcaption { margin-top:12px; font-size:13px; line-height:1.8; color:var(--ink-light); }
+    .story-section .shots-note { font-size:12px; line-height:1.9; color:var(--ink-light); text-align:center; text-wrap:balance; margin:0 0 34px; }
+    @media (max-width:760px) {
+      .shots { grid-template-columns:1fr 1fr; gap:24px 16px; }
+      .shots figure:first-child { grid-column:1/-1; width:100%; max-width:250px; margin:0 auto; }
+      .shots img { border-radius:20px; }
+    }
     .scene-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 40px; }
     .scene { padding:26px 0; border-top:1px solid var(--cream); }
     .scene .occasion { font-size:12px; letter-spacing:.04em; color:var(--ink-light); margin-bottom:12px; }
@@ -353,7 +363,10 @@
   <div class="badges"><span class="badge">App Store · 公開準備中</span><span class="badge">Google Play · 公開準備中</span></div><p class="small-print">アカウント登録は不要。オフラインで遊べます。</p></div>
   <div class="voice-stage"><img class="stage-art" src="../assets/toycall-icon.png" width="512" height="512" alt="黄・ピンク・ミント・水色の背景で、青い受話器を耳に当てて笑う家"><p class="voice-note morning">「ぴよ」<small>お返事は、キャラクターの鳴き声や音で。</small></p><p class="voice-note evening">「うんうん」<small>録音した声のお返事も、遊びの中で。</small></p></div>
 </section>
-<section class="story-section" id="moments"><p class="section-label">How it plays</p><h2><span style="display:inline-block">話しかけると、</span><span style="display:inline-block">返事がかえってくる。</span></h2><p class="section-intro">話しかけると、キャラクターが答えます。答えかたは、次のとおりです。</p>
+<section class="story-section" id="moments"><p class="section-label">How it plays</p><h2><span style="display:inline-block">話しかけると、</span><span style="display:inline-block">返事がかえってくる。</span></h2>
+<div class="shots"><figure><img src="../assets/toycall-screen-home-ja.webp" width="640" height="1385" loading="lazy" decoding="async" alt="赤い屋根のおうち。9つの窓からキャラクターがのぞき、下の窓に家族の電話と録音のマイクがある"><figcaption>窓を押して、お友達を選ぶ。</figcaption></figure><figure><img src="../assets/toycall-screen-choose-ja.webp" width="640" height="1385" loading="lazy" decoding="async" alt="ひよこの画面。「まねっこ」「ひよこのお返事」「おばあちゃん」から遊び方を選べる"><figcaption>遊び方を、選ぶ。</figcaption></figure><figure><img src="../assets/toycall-screen-copycat-ja.webp" width="640" height="1385" loading="lazy" decoding="async" alt="野原に立つ緑のうさぎ。下に、おうちへ戻るボタンとマイクのボタンがある"><figcaption>うさぎと、まねっこ。</figcaption></figure></div>
+<p class="shots-note">画面はプレミアムのものです。無料では広告が表示され、はじめはひよことくまと遊べます。</p>
+<p class="section-intro">話しかけると、キャラクターが答えます。答えかたは、次のとおりです。</p>
 <div class="scene-grid"><article class="scene"><p class="occasion">お返事</p><blockquote>「ぴよ」</blockquote><p>話し終わるたびに、かわいい音や鳴き声でお返事します。</p></article>
 <article class="scene"><p class="occasion">まねっこ</p><blockquote>「まねっこ」</blockquote><p>話した声を、かわいい高めの声でまねします。</p></article>
 <article class="scene"><p class="occasion">録音した声の返事</p><blockquote>「うんうん」</blockquote><p>録音した短い返事で答えます。</p></article>

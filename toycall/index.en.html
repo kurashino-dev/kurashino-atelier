@@ -256,6 +256,16 @@
     .story-section h3 { font-size:16px; line-height:1.8; font-weight:400; margin:0 0 10px; }
     .story-section p { font-size:14px; line-height:2.1; }
     .section-intro { max-width:650px; margin-bottom:30px; }
+    .shots { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:28px; margin:34px 0 12px; }
+    .shots figure { margin:0; text-align:center; }
+    .shots img { display:block; width:100%; height:auto; border:1px solid var(--cream); border-radius:26px; }
+    .shots figcaption { margin-top:12px; font-size:13px; line-height:1.8; color:var(--ink-light); }
+    .story-section .shots-note { font-size:12px; line-height:1.9; color:var(--ink-light); text-align:center; text-wrap:balance; margin:0 0 34px; }
+    @media (max-width:760px) {
+      .shots { grid-template-columns:1fr 1fr; gap:24px 16px; }
+      .shots figure:first-child { grid-column:1/-1; width:100%; max-width:250px; margin:0 auto; }
+      .shots img { border-radius:20px; }
+    }
     .scene-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 40px; }
     .scene { padding:26px 0; border-top:1px solid var(--cream); }
     .scene .occasion { font-size:12px; letter-spacing:.04em; color:var(--ink-light); margin-bottom:12px; }
@@ -352,7 +362,10 @@
   <div class="badges"><span class="badge">App Store · Coming soon</span><span class="badge">Google Play · Coming soon</span></div><p class="small-print">No account needed. Works offline.</p></div>
   <div class="voice-stage"><img class="stage-art" src="../assets/toycall-icon.png" width="512" height="512" alt="A smiling house holding a blue toy phone to its ear"><p class="voice-note morning">“Peep!”<small>Nodding along, in the character’s own sounds.</small></p><p class="voice-note evening">“Uh-huh.”<small>Replies in a recorded voice, too.</small></p></div>
 </section>
-<section class="story-section" id="moments"><p class="section-label">How it plays</p><h2>Talk, and it answers.</h2><p class="section-intro">When you talk, the character answers. Here is how it can answer.</p>
+<section class="story-section" id="moments"><p class="section-label">How it plays</p><h2>Talk, and it answers.</h2>
+<div class="shots"><figure><img src="../assets/toycall-screen-home-en.webp" width="640" height="1385" loading="lazy" decoding="async" alt="A house with a red roof. Characters peek out of nine windows, with a family phone and a recording microphone below"><figcaption>Tap a window to pick a friend.</figcaption></figure><figure><img src="../assets/toycall-screen-choose-en.webp" width="640" height="1385" loading="lazy" decoding="async" alt="The Chick screen, with three ways to play: Chick copies you, Chick answers, or Grandma’s voice"><figcaption>Choose how to play.</figcaption></figure><figure><img src="../assets/toycall-screen-copycat-en.webp" width="640" height="1385" loading="lazy" decoding="async" alt="A green rabbit in a meadow, with a home button and a microphone button below"><figcaption>Rabbit copies you.</figcaption></figure></div>
+<p class="shots-note">Screens show Premium. The free version shows ads and starts with Chick and Bear.</p>
+<p class="section-intro">When you talk, the character answers. Here is how it can answer.</p>
 <div class="scene-grid"><article class="scene"><p class="occasion">Nodding along</p><blockquote>“Peep!”</blockquote><p>Each time you finish talking, the character answers with a cute sound.</p></article>
 <article class="scene"><p class="occasion">Repeat after me</p><blockquote>“Repeat after me”</blockquote><p>It repeats your words in a cute, higher voice.</p></article>
 <article class="scene"><p class="occasion">Recorded replies</p><blockquote>“Uh-huh.”</blockquote><p>It answers with the short replies you recorded.</p></article>
